@@ -2,7 +2,7 @@
 
 ## Current Version
 
-**V0.0.21** — [Nexus-V0.0.21](https://github.com/JohnDough18/Nexus/releases/download/v0.0.21/Nexus-v0.0.21.jar)
+**V0.0.21** — [Nexus-V0.0.21](https://github.com/JohnDough18/Nexus/releases/download/v0.0.21/Nexus-0.0.21.jar)
 
 ## Previous Versions
 
