@@ -1,0 +1,57 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+
+# java
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# Nexus privacy and local development
+/.gradle/
+/build/
+/run/
+/bin/
+/.vscode/
+/.idea/
+/deploy.ps1
+*.zip
+*.log
+*.iml
+.env
+.env.*
+local.properties
+secrets.properties
+crash-reports/
