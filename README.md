@@ -1,9 +1,26 @@
-# SkyBlock Mod
+# Nexus Releases
 
-## Setup
+## Current Version
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+**V0.0.21** — [Nexus-V0.0.21](https://github.com/JohnDough18/Nexus/releases/download/v0.0.21/Nexus-v0.0.21.jar)
 
-## License
+## Previous Versions
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+No previous versions available.
+
+## Requirements
+
+- Minecraft 26.3
+- Fabric Loader
+- Fabric API
+
+## Installation
+
+1. Download the Nexus JAR.
+2. Place the JAR in your Minecraft mods folder.
+3. Launch Minecraft and enjoy!
+
+## Useful Links
+
+- [All Releases](https://github.com/JohnDough18/Nexus/releases)
+- [Report a Bug](https://github.com/JohnDough18/Nexus/issues)
